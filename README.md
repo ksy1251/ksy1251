@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+[![Solved.ac Profile](http://mazassumnida.wtf/api/v2/generate_badge?boj=kelmorian_combine)](https://solved.ac/profile/kelmorian_combine)
+
 <!--
 **ksy1251/ksy1251** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
